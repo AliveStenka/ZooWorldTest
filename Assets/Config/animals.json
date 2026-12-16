@@ -1,0 +1,26 @@
+{
+  "spawn": {
+    "minInterval": 1,
+    "maxInterval": 2
+  },
+  "animals": [
+    {
+      "id": "frog",
+      "rank": 0,
+      "movement": "jump",
+      "weight": 1,
+      "jumpInterval": 1.4,
+      "jumpDistance": 2,
+      "jumpDuration": 0.35,
+      "jumpHeight": 0.8
+    },
+    {
+      "id": "snake",
+      "rank": 1,
+      "movement": "cruise",
+      "weight": 1,
+      "speed": 2.5,
+      "turnInterval": 2.2
+    }
+  ]
+}
